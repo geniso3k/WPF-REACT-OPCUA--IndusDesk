@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|d:\\users\\genis\\source\\repos\\indusdesk monitor\\opcua\\opcuaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|solutionrelative:opcua\\opcuaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|d:\\users\\genis\\source\\repos\\indusdesk monitor\\webviewhost\\webviewbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|solutionrelative:webviewhost\\webviewbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|d:\\users\\genis\\source\\repos\\indusdesk monitor\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|d:\\users\\genis\\source\\repos\\indusdesk monitor\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|solutionrelative:models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|d:\\users\\genis\\source\\repos\\indusdesk monitor\\appservices\\monitoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A12CDC-8951-4D5B-9FDC-9CF06FA040C2}|IndusDesk Monitor.csproj|solutionrelative:appservices\\monitoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MonitoringService.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\AppServices\\MonitoringService.cs",
+              "RelativeDocumentMoniker": "AppServices\\MonitoringService.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\AppServices\\MonitoringService.cs",
+              "RelativeToolTip": "AppServices\\MonitoringService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T00:13:40.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OpcUaClient.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\OPCUA\\OpcUaClient.cs",
+              "RelativeDocumentMoniker": "OPCUA\\OpcUaClient.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\OPCUA\\OpcUaClient.cs",
+              "RelativeToolTip": "OPCUA\\OpcUaClient.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T00:10:52.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Models\\Message.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\Models\\Message.cs",
+              "RelativeToolTip": "Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T00:06:28.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebViewBridge.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\WebViewHost\\WebViewBridge.cs",
+              "RelativeDocumentMoniker": "WebViewHost\\WebViewBridge.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\WebViewHost\\WebViewBridge.cs",
+              "RelativeToolTip": "WebViewHost\\WebViewBridge.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwC8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T00:02:36.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\IndusDesk Monitor\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAlwB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T23:40:05.178Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

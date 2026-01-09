@@ -1,0 +1,41 @@
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\IndusDesk Monitor.exe
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\IndusDesk Monitor.deps.json
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\IndusDesk Monitor.runtimeconfig.json
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\IndusDesk Monitor.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\IndusDesk Monitor.pdb
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\App.g.cs
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor_MarkupCompile.cache
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor_MarkupCompile.lref
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.g.resources
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.AssemblyInfoInputs.cache
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.AssemblyInfo.cs
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.csproj.CoreCompileInputs.cache
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\refint\IndusDesk Monitor.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.pdb
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.genruntimeconfig.cache
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\ref\IndusDesk Monitor.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor.csproj.AssemblyReference.cache
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDesk Monitor_Content.g.cs
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Opc.UaFx.Client.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\System.Management.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\System.ServiceModel.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\unix\lib\netstandard2.0\System.Private.ServiceModel.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Private.ServiceModel.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+D:\Users\Genis\source\repos\IndusDesk Monitor\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+D:\Users\Genis\source\repos\IndusDesk Monitor\obj\Debug\net8.0-windows\IndusDes.F37C7E6D.Up2Date
